@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Aleksei Bitkin — Founder, author, independent AI researcher</title>
+<desc id="desc">A vivid blue, violet and gold geometric banner for a portfolio of GameAccountValue, Mind-OS and Kids AI Test.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080e25"/><stop offset=".5" stop-color="#182a60"/><stop offset="1" stop-color="#31104d"/></linearGradient>
+<linearGradient id="line"><stop stop-color="#22d3ee"/><stop offset=".54" stop-color="#a78bfa"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<linearGradient id="name" x2="1" y2="0"><stop stop-color="#ffffff"/><stop offset=".58" stop-color="#d9eaff"/><stop offset="1" stop-color="#a5f3fc"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#31c7fa" stop-opacity=".38"/><stop offset="1" stop-color="#31c7fa" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M44 0H0V44" fill="none" stroke="#b2d6ff" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="440" rx="26" fill="url(#bg)"/>
+<rect x="2" y="2" width="1196" height="436" rx="24" fill="url(#grid)" stroke="url(#line)" stroke-width="3"/>
+<ellipse cx="1010" cy="140" rx="320" ry="250" fill="url(#glow)"/>
+<g fill="none" stroke="#8af4ff" stroke-width="1.5" opacity=".25">
+<path d="M0 82H27L66 43H232M0 330H37L68 299H212M1200 75H1155L1118 112H1010M1200 356H1164L1128 392H1000"/>
+<circle cx="232" cy="43" r="4"/><circle cx="212" cy="299" r="4"/><circle cx="1010" cy="112" r="4"/>
+</g>
+<g transform="translate(921 141)">
+<circle r="112" fill="none" stroke="#60d8ff" stroke-opacity=".2" stroke-width="2"/>
+<circle r="94" fill="none" stroke="#b5a0ff" stroke-opacity=".5" stroke-dasharray="3 8" stroke-width="2"/>
+<path d="M0 -77L66 -39V39L0 77L-66 39V-39Z" fill="#14234c" fill-opacity=".8" stroke="url(#line)" stroke-width="3"/>
+<path d="M0 -77V0L66 39M0 0L-66 39M-66 -39L66 -39M0 0V77" fill="none" stroke="#a5f3fc" stroke-width="1.5" stroke-opacity=".65"/>
+<circle r="9" fill="#e0fbff"/><circle cx="-66" cy="-39" r="5" fill="#22d3ee"/><circle cx="66" cy="39" r="5" fill="#fbbf24"/><circle cy="-77" r="5" fill="#c4b5fd"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="65" y="77" fill="#67e8f9" font-size="19" font-weight="700" letter-spacing="4">INDEPENDENT TECHNOLOGY PORTFOLIO</text>
+<text x="60" y="153" font-size="65" font-weight="800" fill="url(#name)">ALEKSEI BITKIN</text>
+<text x="65" y="193" fill="#dbeafe" font-size="25">Founder · Author · AI Researcher</text>
+<path d="M65 218H711" stroke="url(#line)" stroke-width="3"/>
+<text x="65" y="256" fill="#c4d4f2" font-size="23">Practical AI. Open research. Transparent engineering.</text>
+<g transform="translate(65 304)">
+<rect width="338" height="94" rx="14" fill="#102e4e" stroke="#22d3ee" stroke-width="2"/><rect width="6" height="94" rx="3" fill="#22d3ee"/>
+<text x="24" y="37" font-size="25" font-weight="bold" fill="#ecfeff">GameAccountValue</text><text x="24" y="66" font-size="17" fill="#a5f3fc">Game analytics · Open data</text>
+</g>
+<g transform="translate(430 304)">
+<rect width="338" height="94" rx="14" fill="#28204d" stroke="#a78bfa" stroke-width="2"/><rect width="6" height="94" rx="3" fill="#a78bfa"/>
+<text x="24" y="37" font-size="25" font-weight="bold" fill="#f5f3ff">Mind-OS</text><text x="24" y="66" font-size="17" fill="#ddd6fe">AI Biohacking · Research</text>
+</g>
+<g transform="translate(795 304)">
+<rect width="338" height="94" rx="14" fill="#392a35" stroke="#fbbf24" stroke-width="2"/><rect width="6" height="94" rx="3" fill="#fbbf24"/>
+<text x="24" y="37" font-size="25" font-weight="bold" fill="#fffbeb">Kids AI Test</text><text x="24" y="66" font-size="17" fill="#fde68a">Education · AI literacy</text>
+</g>
+</g></svg>

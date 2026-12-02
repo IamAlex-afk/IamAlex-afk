@@ -1,84 +1,99 @@
-# Aleksei Sergeevich Bitkin
+<p align="center">
+  <img src="assets/portfolio-banner.svg" width="100%" alt="Aleksei Bitkin — founder, author and independent AI researcher">
+</p>
 
-**Founder of GameAccountValue · Independent AI researcher · Author of AI Biohacking**
+<h1 align="center">Aleksei Sergeevich Bitkin</h1>
+<p align="center"><strong>Building useful AI tools, open research and privacy-conscious digital products.</strong></p>
 
-I build practical AI tools, transparent data products and educational resources. My focus is on explainable results, privacy-conscious design and reproducible evidence.
-
-[GameAccountValue](https://gameaccountvalue.com/) · [Research on Zenodo](https://zenodo.org/records/17972301) · [ORCID](https://orcid.org/0009-0002-7986-3812)
+<p align="center">
+  <a href="https://gameaccountvalue.com/"><strong>GameAccountValue</strong></a> &nbsp; · &nbsp;
+  <a href="https://zenodo.org/records/17972301"><strong>Zenodo research</strong></a> &nbsp; · &nbsp;
+  <a href="https://orcid.org/0009-0002-7986-3812"><strong>ORCID</strong></a>
+</p>
 
 ---
 
-## Featured project · GameAccountValue (GAV)
+## 🎮 01 / GameAccountValue — flagship project
 
 <p align="center">
-  <a href="https://gameaccountvalue.com/">
-    <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/og/default.jpg" alt="GameAccountValue official project banner" width="720">
-  </a>
+  <a href="https://gameaccountvalue.com/"><img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/og/default.jpg" alt="Official GameAccountValue project artwork" width="100%"></a>
 </p>
 
-**Independent game account valuation — not a marketplace.**
+**Know the value of your game account.** Independent estimates, public market research and AI-assisted inventory analysis. Not a marketplace: GAV does not buy, sell or broker accounts.
 
-Free browser-based valuation calculators, dated market asking-price research and AI-assisted inventory analysis through a Telegram bot.
-
-| Coverage | Open research | Privacy by design |
-| :--- | :--- | :--- |
-| 10 games · 24 languages | Public methodology and CC BY 4.0 price dataset | Website calculator runs in the browser; no game credentials required |
-
-[**Try the free calculator**](https://gameaccountvalue.com/) · [Telegram bot](https://t.me/GameAccountValue_Bot) · [Source repository](https://github.com/IamAlex-afk/game-account-value)
-
-### Collector card showcase
+| 🌍 Languages | 🎮 Games | 📊 Data | 🔒 Website calculator |
+| :---: | :---: | :---: | :---: |
+| **24** | **10** | **CC BY 4.0** | **Browser-local** |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/gold.webp" alt="GAV GOLD sample collector card" width="280">
-  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/diamond.webp" alt="GAV DIAMOND sample collector card" width="280">
-  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/whale.webp" alt="GAV WHALE sample collector card" width="280">
+  <a href="https://gameaccountvalue.com/"><strong>▶ FREE CALCULATOR</strong></a> &nbsp; · &nbsp;
+  <a href="https://t.me/GameAccountValue_Bot"><strong>TELEGRAM BOT</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/IamAlex-afk/game-account-value"><strong>OPEN SOURCE</strong></a>
 </p>
 
-*Original GAV demonstration cards from the project's public assets. Sample data, not live valuations or customer records. The paid Telegram audit offers a PDF card and a short 3D animation. Estimates are approximate; cards have no monetary value.*
+### ✦ Original GAV collector cards
 
-### Evidence, not just promises
+<p align="center">
+  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/gold.webp" width="340" alt="Original GAV GOLD sample collector card">
+  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/diamond.webp" width="340" alt="Original GAV DIAMOND sample collector card">
+  <img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/whale.webp" width="340" alt="Original GAV WHALE sample collector card">
+</p>
 
-- [Trust Center](https://gameaccountvalue.com/trust.html) — privacy, verification scope and public test evidence.
-- [Valuation methodology](https://gameaccountvalue.com/methodology.html) — how estimates are calculated and what they cannot establish.
-- [Open market dataset](https://github.com/IamAlex-afk/game-account-value/blob/main/data/game-account-prices.csv) — dated asking-price ranges, not completed sales.
-- [Machine-readable verification](https://gameaccountvalue.com/verification.json) — dated evidence and links to checks.
-- [Privacy policy](https://gameaccountvalue.com/privacy.html) — the browser calculator and Telegram bot have different data-processing requirements.
+*Actual public GAV sample assets. Demonstration values, not customer records or live valuations. The paid Telegram audit offers a PDF card and short 3D animation; cards have no monetary value.*
 
-[![Calculator and source checks](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-audit.yml/badge.svg?branch=main)](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-audit.yml)
+<details>
+<summary><strong>Explore all nine value tiers and two special editions</strong></summary>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/wood.webp" width="220" alt="Original GAV WOOD sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/iron.webp" width="220" alt="Original GAV IRON sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/bronze.webp" width="220" alt="Original GAV BRONZE sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/silver.webp" width="220" alt="Original GAV SILVER sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/gold.webp" width="220" alt="Original GAV GOLD sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/platinum.webp" width="220" alt="Original GAV PLATINUM sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/emerald.webp" width="220" alt="Original GAV EMERALD sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/diamond.webp" width="220" alt="Original GAV DIAMOND sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/whale.webp" width="220" alt="Original GAV WHALE sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/genesis.webp" width="220" alt="Original GAV GENESIS sample collector card">
+<img src="https://raw.githubusercontent.com/IamAlex-afk/game-account-value/main/assets/cards/en/founder.webp" width="220" alt="Original GAV FOUNDER sample collector card">
+</p>
+
+</details>
+
+### 🛡️ Trust built on evidence
+
+[Trust Center](https://gameaccountvalue.com/trust.html) · [Valuation methodology](https://gameaccountvalue.com/methodology.html) · [Market dataset](https://github.com/IamAlex-afk/game-account-value/blob/main/data/game-account-prices.csv) · [Privacy](https://gameaccountvalue.com/privacy.html) · [Verification evidence](https://gameaccountvalue.com/verification.json)
+
+[![Source and calculator checks](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-audit.yml/badge.svg?branch=main)](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-audit.yml)
 [![Live HTTP and privacy checks](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-live-probe.yml/badge.svg?branch=main)](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-live-probe.yml)
+[![Secret scan](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-secrets.yml/badge.svg?branch=main)](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-secrets.yml)
 [![CodeQL analysis](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-codeql.yml/badge.svg?branch=main)](https://github.com/IamAlex-afk/game-account-value/actions/workflows/gav-codeql.yml)
 
-Passing checks are scoped technical evidence, not a comprehensive security certification.
+Market data reflects asking prices, not completed sales. Estimates are approximate. Automated checks are scoped evidence, not a security certification. Telegram image analysis has separate data-processing requirements.
 
 ---
 
-## Other independent projects
+## 🧠 02 / Mind-OS · AI Biohacking
 
-### Mind-OS / AI Biohacking
+**33 Protocols for Consciousness Reboot** — independent philosophical research on cognition and human–AI interaction.
 
-Exploring human cognition, human–AI interaction and philosophical frameworks for the AI era. Mind-OS offers free browser-based self-reflection tools in 12 languages, alongside the 33 Protocols framework. These tools are not clinically validated diagnostic tests.
+Mind-OS offers five free browser-based self-reflection tools in 12 languages. Not clinically validated diagnostic tests.
 
-- [Mind-OS self-check tools](https://iamalex-afk.github.io/human-os-patch-33-protocols/)
-- [Source repository](https://github.com/IamAlex-afk/human-os-patch-33-protocols)
-- [AI Biohacking: 33 Protocols for Consciousness Reboot — research record](https://zenodo.org/records/17972301)
+[Explore Mind-OS](https://iamalex-afk.github.io/human-os-patch-33-protocols/) · [Source code](https://github.com/IamAlex-afk/human-os-patch-33-protocols) · [Research record](https://zenodo.org/records/17972301)
 
-### Kids AI Test
+---
+
+## 🚀 03 / Kids AI Test
 
 <p align="center">
-  <a href="https://iamalex-afk.github.io/kids-ai-test/"><img src="https://raw.githubusercontent.com/IamAlex-afk/kids-ai-test/main/og.png" alt="Kids AI Test official project banner" width="520"></a>
+  <a href="https://iamalex-afk.github.io/kids-ai-test/"><img src="https://raw.githubusercontent.com/IamAlex-afk/kids-ai-test/main/og.png" alt="Official Kids AI Test educational project artwork" width="100%"></a>
 </p>
 
-Free AI literacy for children aged 5–17: age-adapted learning, quizzes and educational mini-games in 10 languages. No account required. Source coverage and translation depth vary by language.
+**AI literacy for ages 5–17.** Free educational lessons, quizzes and mini-games in 10 languages, with four age groups and no registration. Translation depth and source coverage vary.
 
-[Open the learning platform](https://iamalex-afk.github.io/kids-ai-test/) · [Source repository](https://github.com/IamAlex-afk/kids-ai-test)
+[Explore the learning platform](https://iamalex-afk.github.io/kids-ai-test/) · [Source code](https://github.com/IamAlex-afk/kids-ai-test)
 
 ---
 
-## Working principles
-
-- Make methods, sources and limitations visible.
-- Prefer primary sources and reproducible checks to unsupported claims.
-- Respect privacy and distinguish browser-local processing from external AI services.
-- Build accessible, multilingual tools without unnecessary complexity.
-
-**Open research · Practical AI · Transparent engineering**
+<p align="center"><strong>OPEN RESEARCH &nbsp; · &nbsp; PRACTICAL AI &nbsp; · &nbsp; TRANSPARENT ENGINEERING</strong></p>
+<p align="center">Primary sources. Reproducible checks. Visible limitations. Privacy-conscious design.</p>
